@@ -71,8 +71,6 @@ For general information about the Data Dictionary, see [Data Dictionary overview
 
 ## Automatically generate descriptions
 
-{{release-limited-testing-section}}
-
 Instead of writing each description manually, Adobe Analytics can use generative AI to write descriptions for you. You can generate a description for a single component or generate descriptions for many components at the same time.
 
 Generated descriptions:

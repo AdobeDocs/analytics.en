@@ -46,6 +46,22 @@ Both standard and custom bot filtering methods are supported in **[!UICONTROL An
 
 For more detail, see [Understand and configure bot rules](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md).
 
+## Use the Edge Network bot score {#edge-bot-score}
+
+If you send data to Adobe Analytics through the Adobe Experience Platform Edge Network, you can also use [datastream bot detection](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/bot-detection). Datastream bot detection adds a bot score from `0` through `1` to each event, where `0` means that the event isn't considered bot traffic. Depending on your datastream configuration, the score can include decimal values that reflect how confident the Edge Network is that an event comes from a bot.
+
+Analytics data sent through the Edge Network goes through both systems: datastream bot detection adds the bot score, then Analytics applies your report suite's [bot rules](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md). Analytics bot rules don't use the bot score, so the score doesn't remove any data from reporting on its own. To use the bot score in your reporting:
+
+1. Create a [processing rule](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md) that copies the context data variable `a.x.botdetection.score` to an eVar. The score arrives as this context data variable because `botDetection.score` isn't one of the [XDM fields that Analytics maps automatically](/help/implement/aep-edge/xdm-var-mapping.md).
+1. In the eVar's [settings](/help/admin/tools/manage-rs/edit-settings/conversion-var-admin/conversion-var-admin.md), set **[!UICONTROL Expire After]** to **[!UICONTROL Hit]** so that each score applies only to the event that it came from.
+1. [Build a segment](/help/components/segmentation/segmentation-workflow/seg-build.md) that excludes the bot score values that you consider bot traffic. Apply the segment to your Analysis Workspace projects, or use it in a [virtual report suite](/help/components/vrs/vrs-about.md) to remove that traffic from all reporting.
+
+>[!TIP]
+>
+>eVar values are text, so segments can't compare bot scores numerically. Use text operators instead, such as **[!UICONTROL equals]** `1` or **[!UICONTROL starts with]** `0.9`.
+
+To also report on the name of the bot or rule that matched, map `a.x.botdetection.name` to a second eVar.
+
 ## Use a combination of Adobe Tools
 
 In addition, since bots are morphing quickly, Adobe offers several other powerful features that, when combined properly and on a regular basis, can help drive the removal of these enemies of data quality. Those features are: Visitor ID Service, segmentation, Data Warehouse, customer attributes, and virtual report suites. Here is an overview of how you can use these tools.

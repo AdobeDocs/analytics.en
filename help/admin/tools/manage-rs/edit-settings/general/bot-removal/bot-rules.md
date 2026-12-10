@@ -43,7 +43,7 @@ Bot traffic data is stored in a separate repository for display in the Bots and 
 
 >[!NOTE]
 >
->The Adobe Experience Platform Edge Network provides a [bot detection service](https://experienceleague.adobe.com/docs/experience-platform/datastreams/bot-detection.html) which labels hits identified as being from bots. The bot detection process used in Adobe Analytics is separate and does not reference the bot score included on data arriving through the Edge Network. However, the two systems use the same IAB bot list.
+>The Adobe Experience Platform Edge Network provides a separate [bot detection service](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/bot-detection) that adds a bot score to data sent through the Edge Network. Analytics data sent through the Edge Network goes through both systems, but Analytics bot rules don't use the bot score. Both systems can use the IAB bot list, but their results can differ because datastream bot detection also supports its own rules and signal-based detection. To use the bot score in Analytics reporting, see [Use the Edge Network bot score](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-removal.md#edge-bot-score).
 
 ## Update or upload bot rules
 

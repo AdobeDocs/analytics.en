@@ -46,6 +46,18 @@ For example, you have a page name called *My cool product*.
 * The segment rule **[!UICONTROL Page name]** **[!UICONTROL matches]** `* product` will match the above page name. 
 * However, the rule **[!UICONTROL Page name]** **[!UICONTROL matches]** `My \* product` matches only the page name *My * Product*.
 
+## Spaces in segment values {#spaces}
+
+{{release-limited-testing-section}}
+
+Segments treat spaces as part of the value you enter. This includes spaces at the beginning, middle, or end of a value.
+
+* **Spaces at the beginning or end of a value**: A space at the beginning or end of a value changes what the value matches. For example, suppose your App ID dimension includes the values `MyApp 1.4.2` and `MyApp 2.21.0`, and you want to exclude all version 1 releases:
+    * **[!UICONTROL App ID]** **[!UICONTROL does not contain]** ` 1.` (a space followed by `1.`) excludes `MyApp 1.4.2` but keeps `MyApp 2.21.0`.
+    * **[!UICONTROL App ID]** **[!UICONTROL does not contain]** `1.` (without the space) excludes both values, because `2.21.0` also contains `1.`.
+* **Spaces between words**: The **[!UICONTROL contains]** operator evaluates the whole value, including spaces between words. For example, **[!UICONTROL Page Name]** **[!UICONTROL contains]** `post office` matches *Post office hours*, but not *Post a comment* or *Office locations*. To match items that contain any of several words, use **[!UICONTROL contains any of]**.
+* **Values that contain only spaces**: A value made up only of spaces is evaluated like any other value. For example, **[!UICONTROL Page Name]** **[!UICONTROL contains]** a single space matches any page name that contains a space.
+
 ## Standard operators
 
 | Operator | The selected dimension, segment, or metric event... |

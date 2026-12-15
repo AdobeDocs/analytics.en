@@ -42,7 +42,7 @@ topic_v2:
 ---
 # Current Adobe Analytics release notes (October - December 2026)
 
-**Last update**: October 29, 2026
+**Last update**: December 11, 2026
 
 These release notes cover the October 2026 release period. Adobe Analytics releases operate on a [continuous delivery model](releases.md), which allows for a more scalable, phased approach to feature deployment. Accordingly, these release notes are updated several times a month. Please check them regularly.
 
@@ -55,6 +55,7 @@ These release notes cover the October 2026 release period. Adobe Analytics relea
 | **Concise legend labels in visualizations**<br/>You can now shorten visualization legend labels, allowing you to tell them apart at a glance. The [!UICONTROL Concise labels] setting intelligently focuses on the information that differentiates one label from another by removing metric, segment, dimension item, or date range names that every label shares.<p>Without concise labels, every legend label repeats the shared names, which can result in long labels whose differences are visible only on hover.</p><p>Concise labels are off by default and are available for area, bar, combo, donut, histogram, horizontal bar, line, and Venn visualizations, including stacked versions.</p><p>For more information, see [Concise labels](/help/analyze/analysis-workspace/visualizations/freeform-analysis-visualizations.md#concise-labels).</p> | | October 29, 2026 |
 | **Automatically generate descriptions for components and projects** <br/>You can now automatically generate descriptions for dimensions, metrics, calculated metrics, segments, and date ranges. This helps Workspace users understand which components to use, especially in organizations with large component libraries. <p>You can generate a description for a single component, or generate descriptions for many components at the same time. For more information, see [Automatically generate descriptions](/help/analyze/analysis-workspace/components/add-component-descriptions.md#automatically-generate-descriptions).</p><p>You can also generate descriptions for Workspace projects when you [save a project](/help/analyze/analysis-workspace/build-workspace-project/save-projects.md) or from [Project info & settings](/help/analyze/analysis-workspace/build-workspace-project/create-projects.md#project-info-settings).</p> | October 29, 2026 | November 18, 2026 |
 | **Classification data improvements in Data Warehouse reports**<br/> Classification data is now more accurate in Data Warehouse reports. With these improvements, you might notice the following differences in your Data Warehouse reports:<ul><li>**Blank values where you previously saw classification values**: When a classification value is deleted from a classification set, Data Warehouse now correctly shows a blank. Previously, a deleted classification value could keep appearing in later reports.</li><li>**More complete classification values**: In some cases, Data Warehouse previously showed only one of several different classification values. Data Warehouse now shows each value.</li><li>**Classification values may be represented differently in Analysis Workspace (uncommon)**: Data Warehouse can display all associated classification values, while Analysis Workspace presents a single value. As a result, classification values may occasionally differ between Data Warehouse and Analysis Workspace.</li></ul><p>For more information, see [Classification dimensions in Data Warehouse](/help/export/data-warehouse/component-support.md#classifications).</p> | October 14, 2026 | January 2027 |
+| **Improved handling of spaces in Data Warehouse segments**<br/>To align more closely with Analysis Workspace, Data Warehouse now retains spaces in segment values. This includes spaces at the beginning, middle, or end of a value.<p>Previously, Data Warehouse handled spaces as follows:</p><ul><li>Spaces at the beginning and end of a segment value were removed.</li><li>Spaces between words were treated as separators for "contains" operators, so each word was evaluated as a separate value.</li><li>Values that contained only spaces were ignored for "contains" operators.</li></ul><p>As a result of this change, some Data Warehouse reports that use segments might return different results. If your segments use values that include spaces, check that those reports return the results you expect.</p><p>For more information, see [Spaces in segment values](/help/components/segmentation/seg-reference/seg-operators.md#spaces).</p> | | January 4, 2027 |
 | **Adobe Brand Visibility integration**<br/>Connect Adobe Brand Visibility with your organization's Adobe Analytics data so you can measure how AI-driven discovery translates into real website engagement and business outcomes.<p>(Documentation link to follow.)</p> | | TBD <br/>(Originally planned for October 2026) |
 | **CX Enterprise Coworker: Analyze Adobe Analytics data in Coworker Chat** <br/>Adobe CX Enterprise Coworker Chat can now perform advanced data analysis that was previously possible only in Analysis Workspace. Coworker Chat accesses data from your Adobe Analytics report suites, allowing you to explore that data and get answers to natural-language prompts.<p>For more information, see [Analyze data with Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/analytics-overview) in the Adobe CX Enterprise Coworker documentation.</p> | October 2, 2026 | October 29, 2026<p>(Originally planned for September 25, 2026)</p> |
 | **CX Enterprise Coworker: Root cause analysis for Adobe Analytics data**<br/>Coworker Chat can now investigate why a metric changed in your Adobe Analytics report suites, instead of only reporting that it changed. Ask about a change in a known metric over a known period, such as "Why did revenue spike on Tuesday?", and Coworker Chat surfaces the dimensions and segments that contributed to the change.<p>For more information, see [Business performance overview](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/business-performance/business-performance) in the Adobe CX Enterprise Coworker documentation.</p> | October 13, 2026 | October 29, 2026 |
@@ -63,18 +64,20 @@ These release notes cover the October 2026 release period. Adobe Analytics relea
 
 ### Fixes in Adobe Analytics
 
-**Activity Map**: AN-494609, AN-493182
-**Analysis Workspace**: AN-495340, AN-494789, AN-493307, AN-468900
-**Classifications**: AN-498043, AN-496619, AN-496468, AN-496217, AN-496133, AN-495567, AN-494651, AN-494345, AN-494312, AN-494261, AN-493645, AN-493507, AN-493336, AN-492869, AN-492812, AN-492751, AN-492750, AN-492741, AN-491032, AN-490802, AN-490796, AN-467849
-**Data Feeds and Data Warehouse**: AN-494937, AN-493065, AN-489796, AN-479109
-**Migration**: AN-489850, AN-468014
-**Exports**: AN-494337, AN-486563
-**Report Builder**: AN-496602, AN-494224, AN-493737, AN-493508, AN-493505, AN-492806, AN-468981, AN-454376
-**Reporting**: AN-493637, AN-461260
-**Report suites**: AN-496773, AN-495227, AN-494981, AN-494372, AN-494370, AN-493629
-**Scheduled reports**: AN-491103
-**Segmentation**: 
-**Other**: AN-496398, AN-494453, AN-492494
+<!--This is currently through Dec 11 @3:24pm-->
+
+**Activity Map**: AN-510096, AN-503091, AN-496222, AN-493863, AN-494351
+**Analysis Workspace**: AN-512027, AN-506723, AN-509075, AN-509084, AN-506166, AN-503554, AN-504059, AN-504714, AN-503131, AN-503120, AN-497754, AN-496202, AN-496176, AN-499785, AN-492837, AN-493675, AN-514215, AN-514246, AN-514354, AN-468343, AN-454991, AN-468242, AN-467910, AN-510057
+**Classifications**: AN-512607, AN-506741, AN-508162, AN-507906, AN-507909, AN-508517, AN-506222, AN-500535, AN-504169, AN-504585, AN-503092, AN-502917, AN-501788, AN-501783, AN-503575, AN-503860, AN-503165, AN-500962, AN-498807, AN-496198, AN-495622, AN-495205, AN-495819, AN-495341, AN-499745, AN-496967, AN-490948, AN-493498, AN-498821, AN-498768, AN-498556, AN-510527, AN-509709, AN-506799, AN-512661, AN-498926, AN-496836, AN-467069, AN-466014, AN-493538, AN-406222, AN-349920, AN-510479, AN-514768, AN-504243, AN-512641, AN-514649, AN-496741, AN-406130
+**Data Feeds and Data Warehouse**: AN-518742, AN-512188, AN-509486, AN-506156, AN-507875, AN-508572, AN-503189, AN-504152, AN-504273, AN-494765, AN-511676, AN-514109, AN-510039, AN-517925, AN-514104, AN-514133, AN-435001, AN-438439, AN-441914, AN-512233, AN-504171, AN-502897, AN-503551
+**Migration**: AN-504339, AN-505417
+**Exports**: AN-505906, AN-502102, AN-497063
+**Report Builder**: AN-507040, AN-503623, AN-498671, AN-496203, AN-495591, AN-499565, AN-499494, AN-502100, AN-513348, AN-452887, AN-441864, AN-377504
+**Reporting**: AN-497784, AN-502251, AN-498998, AN-493268, AN-494748, AN-451383, AN-519210
+**Report suites**: AN-512625, AN-506697, AN-495181, AN-499750, AN-510645, AN-502121, AN-466966
+**Scheduled reports**: AN-512029, AN-498635, AN-494373, AN-493900
+**Segmentation**: AN-501768, AN-504667, AN-510436, AN-510285, AN-513289, AN-458284, AN-463078
+**Other**: AN-511521, AN-508173, AN-508526, AN-510535, AN-504260, AN-502125, AN-501895, AN-504002, AN-498558, AN-497014, AN-495628, AN-499726, AN-499399, AN-510733
 
 ### End-of-life (EOL) notices {#eol}
 

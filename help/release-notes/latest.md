@@ -2,6 +2,7 @@
 title: Current Adobe Analytics release notes
 description: View the current Adobe Analytics release notes
 feature: Release Notes
+hold: true
 exl-id: 97d16d5c-a8b3-48f3-8acb-96033cc691dc
 TQID: 'https://experienceleague.adobe.com/yw30Yij2NBaeuWFqxD4-VH1Hysf8dxOpxHUwsFCYEw8'
 product_v2:
@@ -42,7 +43,7 @@ topic_v2:
 ---
 # Current Adobe Analytics release notes (October - December 2026)
 
-**Last update**: December 11, 2026
+**Last update**: December 15, 2026
 
 These release notes cover the October 2026 release period. Adobe Analytics releases operate on a [continuous delivery model](releases.md), which allows for a more scalable, phased approach to feature deployment. Accordingly, these release notes are updated several times a month. Please check them regularly.
 
@@ -78,6 +79,12 @@ These release notes cover the October 2026 release period. Adobe Analytics relea
 **Scheduled reports**: AN-512029, AN-498635, AN-494373, AN-493900
 **Segmentation**: AN-501768, AN-504667, AN-510436, AN-510285, AN-513289, AN-458284, AN-463078
 **Other**: AN-511521, AN-508173, AN-508526, AN-510535, AN-504260, AN-502125, AN-501895, AN-504002, AN-498558, AN-497014, AN-495628, AN-499726, AN-499399, AN-510733
+
+### Important notices for Adobe Analytics administrators {#admin}
+
+| Notice | Date added or updated | Description |
+| --- | --- | --- |
+| **Upcoming change to DMA data in data feeds** | December 15, 2026 | Nielsen has updated the licensing terms for its Designated Market Area (DMA) data as it relates to data feeds. Beginning **March 31, 2027**, the `geo_dma` and `m_geo_dma` columns in data feeds are populated only for organizations that have a licensing agreement directly with Nielsen. For all other organizations, these columns remain in data feeds so that existing feed configurations continue to work, but they contain an empty string (`""`) in newly delivered files.<p>This change doesn't affect DMA data in Analysis Workspace, Data Warehouse, or scheduled reports. Data feed files delivered before March 31, 2027 aren't changed.</p><p>If your organization relies on DMA data in data feeds, begin the Nielsen licensing process well before March 31, 2027 to avoid disruption.</p><p>For more information, including how to have DMA data enabled for your organization after you obtain a Nielsen license, see [DMA data in data feeds](/help/export/analytics-data-feed/c-df-contents/dma-data.md).</p> |
 
 ### End-of-life (EOL) notices {#eol}
 

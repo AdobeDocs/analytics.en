@@ -20,7 +20,7 @@ topic_v2:
 ---
 # DMA data in data feeds
 
-Nielsen has updated the licensing terms for its Designated Market Area (DMA) data as it relates to data feeds. Beginning **March 31, 2027**, event-level DMA data in data feeds is populated only if your organization has a licensing agreement directly with Nielsen. This change might affect your business processes.
+Nielsen has updated the licensing terms for its Designated Market Area (DMA) data as it relates to data feeds. Beginning **March 31, 2027**, event-level DMA data in data feeds is populated only if your organization has a licensing agreement directly with Nielsen. This change might affect your business processes. 
 
 >[!IMPORTANT]
 >

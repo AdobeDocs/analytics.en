@@ -2,7 +2,6 @@
 title: DMA data in data feeds
 description: Learn about the upcoming change to Nielsen DMA data in data feeds, and how to keep receiving DMA data if your organization has a license with Nielsen.
 feature: Data Feeds
-hold: true
 product_v2:
   - id: e55547f1-a1ff-40c6-8978-026e40ab7fa4
     internal-label: Analytics
@@ -39,8 +38,7 @@ For organizations without a direct licensing agreement, these columns remain in 
 ## What isn't changing {#not-changing}
 
 * **DMA data in Analysis Workspace, Data Warehouse, and scheduled reports:** DMA data in these tools isn't affected. No additional licensing with Nielsen is required to keep using it.
-* **Previously delivered data feed files:** Data feed files delivered before March 31, 2027 aren't changed. DMA values in those files remain intact.
-* **Data feeds until March 31, 2027:** Until the change takes effect, data feeds continue to include DMA values as they do today.
+* **Previously delivered data feed files:** Data feed files delivered before March 31, 2027 continue to include DMA values. Files aren't changed after delivery.
 
 ## Keep receiving DMA data in data feeds {#keep-receiving-dma-data}
 

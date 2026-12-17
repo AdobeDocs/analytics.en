@@ -39,16 +39,16 @@ Why should you review your implementation every few months? So you can address a
 
 ## 1. Start with your top 5 KPIs
 
-Knowing your top 5 key performance indicators (KPIs) will help you determine the associated metrics and dimensions you need to examine. If you haven't refreshed your KPIs in the last 6 months or if your business hasn't created KPIs yet, follow [these instructions](/help/implement/review/define-kpis.md).
+Knowing your top 5 key performance indicators (KPIs) helps you determine the associated metrics and dimensions you need to examine. If you haven't refreshed your KPIs in the last 6 months or if your business hasn't created KPIs yet, follow [these instructions](/help/implement/review/define-kpis.md).
 
 ## 2. Make sure that your KPI metrics and variables still function well
 
 Remember, code updates over time can have unintended ramifications. You want to make sure that all the metrics and dimensions associated with your [top 5 KPIs](/help/implement/review/define-kpis.md) still function properly. Ideally, this is done right after a website release; if you haven't done it in the last few months, do it *now*. To do this:
 
-* Create dashboards to see hourly trended views of these critical metrics and variables (or set up [alerts](/help/components/alerts/alerts-overview.md) for each metric). Then monitor them for a day or two to ensure you're getting the data you expect, and the data is correct. Look for inflection points. Be prepared to remediate any critical issues immediately. If you find any discrepancies, look in your data layer, tag manager rules, and processing rules to find out why.
-* Re-run the [Analytics Health Dashboard](https://express.adobe.com/page/tnNQGNlfzta3b/) to monitor broad trends of your KPI metrics and variables.
+* Create dashboards to see hourly trended views of these critical metrics and variables (or set up [alerts](/help/components/alerts/alerts-overview.md) for each metric). Then monitor them for a day or two to ensure you're getting the data you expect and the data is correct. Look for inflection points. Be prepared to remediate any critical issues immediately. If you find any discrepancies, look in your data layer, tag manager rules, and processing rules to find out why.
+* Re-run the [Analytics Health Dashboard](https://adobe.ly/aahealth) to monitor broad trends of your KPI metrics and variables.
 
-*For more details about how to make sure that your metrics and variables are functioning properly, [read these tips](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-discussions/my-five-best-tips-for-keeping-adobe-analytics-humming/td-p/388608) from Adobe Analytics Champion Sarah Owen.*
+*For more details about how to make sure that your metrics and variables are functioning properly, [read these tips](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134) from Adobe Analytics Champion Sarah Owen.*
 
 ## 3. Thoroughly examine the data from the updated section of your site
 
@@ -58,9 +58,9 @@ Ensure that the most recent site release did not adversely impact the data colle
 
 If you have added or changed any metrics or variables recently, you need to update your Business Requirement Document (BRD) and Solution Design Reference (SDR). 
 
-If you don't have documentation of your implementation, export a list of variables and create your BRD or SDR using [this template](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html#implementation).
+If you don't have documentation of your implementation, export a list of variables and create your BRD or SDR using [this template](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
-## 5. Immediately address any gaps your find in your data quality
+## 5. Immediately address any gaps you find in your data quality
 
 Assess the situation and make a plan to remediate the data. Then make the needed changes, update your documentation, and inform your stakeholders about the changes you made.
 

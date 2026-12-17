@@ -39,16 +39,16 @@ topic_v2:
 
 Why should you review your implementation every 6 months? Because you need to make sure that your implementation stays aligned with your business needs! You also want to address any issues with data quality while they're small and before they grow into major data issues that could erode stakeholders' confidence. In addition to these Full Reviews every 6 months, you should also be doing [Focused Reviews](/help/implement/review/focused-review.md), after each website release.
 
-## 1. Make sure that your implementation is still fully aligned with our business needs
+## 1. Make sure that your implementation is still fully aligned with your business needs
 
-Meet with the business owner and/or analysts to review the changing business needs. For any needs or measurement opportunities that are not currently being met by your implementation, figure out how to update your KPIs and measurement plans. Remember to record your changes in your [BRD and SDR](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html#implementation).
+Meet with the business owner and/or analysts to review the changing business needs. For any needs or measurement opportunities that are not currently being met by your implementation, figure out how to update your KPIs and measurement plans. Remember to record your changes in your [BRD and SDR](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## 2. Make sure that your metrics and variables are still functioning well
 
 Briefly review all your metrics and variables, in order of importance to the business, to make sure that the data is collecting correctly. Start with your most crucial metrics and variables – the ones associated with your [top 5 KPIs](/help/implement/review/define-kpis.md#review). To do this:
 
-* Create dashboards to see monthly trended views of your metrics and variables (or set up [alerts](/help/components/alerts/alerts-overview.md) for each one) to ensure you're getting the data you expect, and the data is correct. If you find any discrepancies, examine your data layer, tag manager rules, and processing rules to find out why.
-* Re-run the [Analytics Health Dashboard](https://assets.adobe.com/public/8ff304bb-18e0-434b-54d1-39199422ba1c) to monitor broad trends of your metrics and variables.
+* Create dashboards to see monthly trended views of your metrics and variables (or set up [alerts](/help/components/alerts/alerts-overview.md) for each one) to ensure you're getting the data you expect and the data is correct. If you find any discrepancies, examine your data layer, tag manager rules, and processing rules to find out why.
+* Re-run the [Analytics Health Dashboard](https://adobe.ly/aahealth) to monitor broad trends of your metrics and variables.
   
 Don't allow your implementation to get bloated with metrics and variables you don't need. Disable metrics or variables that the business no longer needs or uses. You may want to delete or repurpose them later.
 
